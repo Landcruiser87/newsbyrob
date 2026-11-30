@@ -1,4 +1,96 @@
 {
+  "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.jpn.html": {
+    "author": null,
+    "category": "main_feed",
+    "country": "JA",
+    "creator": null,
+    "description": "Exercise normal precaution<p>in <b>Japan.</b></p>\n<p>Japan is generally a safe destination for travelers.</p>\n<p>Japan regularly experiences earthquakes and tsunamis. Review our information on <u><a href='https://travel.state.gov/en/international-travel/travel-advisories/japan.html#weather' title='Weather and Natural Disasters'>Weather and Natural Disasters</a></u> in Japan.</p>\n<p>Review our <u><a title='Travel guidance for Japan' href='https://travel.state.gov/en/international-travel/travel-advisories/japan.html#requirements'>Travel Guidance for Japan</a></u> to learn how to prepare for a safe trip.</p>",
+    "identifier": "JA,advisory",
+    "keyword": "advisory",
+    "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.jpn.html",
+    "pub_date": "11-30-2026_00-00-00",
+    "pull_date": "11-30-2026_15-28-39",
+    "source": "https://travel.state.gov",
+    "threat_level": "Level 1: Exercise Normal Precautions",
+    "title": "Japan - Level 1: Exercise Normal Precautions"
+  },
+  "735525f3-b0d9-448e-9135-e27cedec575b": {
+    "author": null,
+    "category": "Forms Updates",
+    "creator": "USCIS",
+    "description": "Edition Date: 11/30/26. You can find the edition date at the bottom of the page of Form G-1055, Fee Schedule.",
+    "link": "https://www.uscis.gov/g-1055",
+    "pub_date": "11-30-2026_15-07-43",
+    "pull_date": "11-30-2026_15-28-36",
+    "source": "https://www.uscis.gov",
+    "title": "Form G-1055, Fee Schedule"
+  },
+  "CBMi-AFBVV95cUxQWEg5RTJCYTh6ZWFfUi1xZWRRR0J2c21mZ3Y1VnVsX2RTOWJxNExzRDZHei1veW93UENQNlplano0Y2FKTmFwbXNLTWVOQ3duRFRKWnprd2NEazlMc0RYQ2JLN01VcURDcXhqM2hmRDVtNEI5SXhDWXoyYXVsRlBnREk1X3pJeTAtMlpmcEJ0bWoyM212N0RpQUZad0pOS2lkYjRvLTYwTzEyZUczYm5EYnZkNTNCT2hKeEZ1RC1pVUNjcTNqZlZjelZYaFNRdEZpY2tNcGQ3OUN3RHJOSHJrMDB0ZGY4T00xaFZUeXFwMDBkQzQ5UFliQw": {
+    "author": null,
+    "category": "US Immigration Changes",
+    "creator": null,
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMi-AFBVV95cUxQWEg5RTJCYTh6ZWFfUi1xZWRRR0J2c21mZ3Y1VnVsX2RTOWJxNExzRDZHei1veW93UENQNlplano0Y2FKTmFwbXNLTWVOQ3duRFRKWnprd2NEazlMc0RYQ2JLN01VcURDcXhqM2hmRDVtNEI5SXhDWXoyYXVsRlBnREk1X3pJeTAtMlpmcEJ0bWoyM212N0RpQUZad0pOS2lkYjRvLTYwTzEyZUczYm5EYnZkNTNCT2hKeEZ1RC1pVUNjcTNqZlZjelZYaFNRdEZpY2tNcGQ3OUN3RHJOSHJrMDB0ZGY4T00xaFZUeXFwMDBkQzQ5UFliQw?oc=5\" target=\"_blank\">DHS | Foreign workers who lose their jobs in the U.S. would have to leave sooner: what would change if the proposal moves forward</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">El Cronista</font>",
+    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQWEg5RTJCYTh6ZWFfUi1xZWRRR0J2c21mZ3Y1VnVsX2RTOWJxNExzRDZHei1veW93UENQNlplano0Y2FKTmFwbXNLTWVOQ3duRFRKWnprd2NEazlMc0RYQ2JLN01VcURDcXhqM2hmRDVtNEI5SXhDWXoyYXVsRlBnREk1X3pJeTAtMlpmcEJ0bWoyM212N0RpQUZad0pOS2lkYjRvLTYwTzEyZUczYm5EYnZkNTNCT2hKeEZ1RC1pVUNjcTNqZlZjelZYaFNRdEZpY2tNcGQ3OUN3RHJOSHJrMDB0ZGY4T00xaFZUeXFwMDBkQzQ5UFliQw?oc=5",
+    "pub_date": "11-30-2026_17-00-21",
+    "pull_date": "11-30-2026_15-29-12",
+    "source": "https://www.news.google.com",
+    "title": "DHS | Foreign workers who lose their jobs in the U.S. would have to leave sooner: what would change if the proposal moves forward - El Cronista"
+  },
+  "CBMi5wFBVV95cUxQZGh6ekxfc0xza2cta2gzQmdiNWlaSDJRdjluWjZLMnlOZnJiZm95VGxtam5JUWE3WXBRREY3S09Sek1vZU91VW5tNTlvWHVHa1VoTUpRME52VWhPZ0FIaXNMMC1Ma0hqZHp4S2U4a29QcG9UQ3dSeEtUOU1FZ0VJWHpSTkZDTTRyY0JNaG81VnpsWldEVFVULWg0YVEwWmRJRmVmVGtFWkhrRmxzcjlVd0cyNVRyM0hOZnFNVDduMjVOOTFqNGZDOGdncVI0a0JkaUh1SGtYRVdVOXB0aWRNRFBCRWhTQWs": {
+    "author": null,
+    "category": "US Immigration Changes",
+    "creator": null,
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZGh6ekxfc0xza2cta2gzQmdiNWlaSDJRdjluWjZLMnlOZnJiZm95VGxtam5JUWE3WXBRREY3S09Sek1vZU91VW5tNTlvWHVHa1VoTUpRME52VWhPZ0FIaXNMMC1Ma0hqZHp4S2U4a29QcG9UQ3dSeEtUOU1FZ0VJWHpSTkZDTTRyY0JNaG81VnpsWldEVFVULWg0YVEwWmRJRmVmVGtFWkhrRmxzcjlVd0cyNVRyM0hOZnFNVDduMjVOOTFqNGZDOGdncVI0a0JkaUh1SGtYRVdVOXB0aWRNRFBCRWhTQWs?oc=5\" target=\"_blank\">How can we prepare for changes in immigration and asylum law? Join us for our new Knowledge is Power workshop on 27 January!</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Right to Remain</font>",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZGh6ekxfc0xza2cta2gzQmdiNWlaSDJRdjluWjZLMnlOZnJiZm95VGxtam5JUWE3WXBRREY3S09Sek1vZU91VW5tNTlvWHVHa1VoTUpRME52VWhPZ0FIaXNMMC1Ma0hqZHp4S2U4a29QcG9UQ3dSeEtUOU1FZ0VJWHpSTkZDTTRyY0JNaG81VnpsWldEVFVULWg0YVEwWmRJRmVmVGtFWkhrRmxzcjlVd0cyNVRyM0hOZnFNVDduMjVOOTFqNGZDOGdncVI0a0JkaUh1SGtYRVdVOXB0aWRNRFBCRWhTQWs?oc=5",
+    "pub_date": "11-30-2026_15-50-56",
+    "pull_date": "11-30-2026_15-29-12",
+    "source": "https://www.news.google.com",
+    "title": "How can we prepare for changes in immigration and asylum law? Join us for our new Knowledge is Power workshop on 27 January! - Right to Remain"
+  },
+  "CBMiiwFBVV95cUxPVjZPQ2NuZUxaZDdLR3ZuN0dzZXZpWDdDQ1RiUk8tVlRyNTB6SUVqMmk0ZnlYSXRmTWpDWVZybmhhdjJGX2poQVM3NFJsUzJXVUdjQ1Y1ZzVsMU10TEVDbkY2eTlseTU4b1RiTzBSbW5HTkdjajFXRm02YWU0cHhKT2xyR244NHJjUXZz": {
+    "author": null,
+    "category": "US Immigration Changes",
+    "creator": null,
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVjZPQ2NuZUxaZDdLR3ZuN0dzZXZpWDdDQ1RiUk8tVlRyNTB6SUVqMmk0ZnlYSXRmTWpDWVZybmhhdjJGX2poQVM3NFJsUzJXVUdjQ1Y1ZzVsMU10TEVDbkY2eTlseTU4b1RiTzBSbW5HTkdjajFXRm02YWU0cHhKT2xyR244NHJjUXZz?oc=5\" target=\"_blank\">ICE in Philadelphia: How will Democrats\u2019 blue wave impact immigration enforcement in the region?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WHYY</font>",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVjZPQ2NuZUxaZDdLR3ZuN0dzZXZpWDdDQ1RiUk8tVlRyNTB6SUVqMmk0ZnlYSXRmTWpDWVZybmhhdjJGX2poQVM3NFJsUzJXVUdjQ1Y1ZzVsMU10TEVDbkY2eTlseTU4b1RiTzBSbW5HTkdjajFXRm02YWU0cHhKT2xyR244NHJjUXZz?oc=5",
+    "pub_date": "11-30-2026_10-12-54",
+    "pull_date": "11-30-2026_15-29-12",
+    "source": "https://www.news.google.com",
+    "title": "ICE in Philadelphia: How will Democrats\u2019 blue wave impact immigration enforcement in the region? - WHYY"
+  },
+  "CBMiW0FVX3lxTE9vb29yYUQ0S0ZGU0dxM0RUQWFGZGp6RTFtVlFnTWthVGVOMFhfSkZLSHZlNVhMSU9WUUNVZEg4YzBLbVBDZHdKbUZnQnNrQk5mRW1fS1FMXzQ4MGM": {
+    "author": null,
+    "category": "US Immigration Changes",
+    "creator": null,
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vb29yYUQ0S0ZGU0dxM0RUQWFGZGp6RTFtVlFnTWthVGVOMFhfSkZLSHZlNVhMSU9WUUNVZEg4YzBLbVBDZHdKbUZnQnNrQk5mRW1fS1FMXzQ4MGM?oc=5\" target=\"_blank\">Immigration changes will reset my clock to zero</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBC</font>",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vb29yYUQ0S0ZGU0dxM0RUQWFGZGp6RTFtVlFnTWthVGVOMFhfSkZLSHZlNVhMSU9WUUNVZEg4YzBLbVBDZHdKbUZnQnNrQk5mRW1fS1FMXzQ4MGM?oc=5",
+    "pub_date": "11-30-2026_06-05-06",
+    "pull_date": "11-30-2026_15-29-12",
+    "source": "https://www.news.google.com",
+    "title": "Immigration changes will reset my clock to zero - BBC"
+  },
+  "70696": {
+    "author": null,
+    "category": "National Security",
+    "creator": "ICE Headline News Feed by Category - National Security",
+    "description": "On Nov. 17, HSI Wilmington reported the federal arrest of\u202fAmerigo Di Nolfi, a citizen of the United Kingdom, on two felony counts related to voter fraud.",
+    "link": "https://www.ice.gov/news/releases/wrong-country-wrong-ballot-ice-hsi-agents-arrest-italian-national-illegal-voting",
+    "pub_date": "11-30-2026_13-41-40",
+    "pull_date": "11-30-2026_15-29-41",
+    "source": "https://www.ice.gov",
+    "title": "Wrong country, wrong ballot: ICE  HSI agents arrest Italian national for illegal voting"
+  },
+  "70693": {
+    "author": null,
+    "category": "Enforcement and Removal",
+    "creator": "ICE Headline News Feed by Category - Enforcement and Removal",
+    "description": "On Nov. 18, ICE\u2019s Homeland Security Investigations Syracuse arrested Inna Opatska, a Ukrainian national, on a charge of voting by an alien.",
+    "link": "https://www.ice.gov/news/releases/ice-hsi-syracuse-arrests-ukrainian-national-illegal-voting",
+    "pub_date": "11-30-2026_11-19-34",
+    "pull_date": "11-30-2026_15-29-50",
+    "source": "https://www.ice.gov",
+    "title": "ICE HSI Syracuse arrests Ukrainian national for illegal voting"
+  },
   "CBMirAFBVV95cUxQVkJnUVdtZ1p3SjlxZVE2XzFDbE9BY09PVVZ5YnNyM0JWb2pCOGJMcjdDQ0x3bGFWeXBjeGtlNzhFLUhKQjlmTWp2SlJ1MnVsQ3dJcEN5cjJheFpJRWNyb1ZEd2xLRUZYaVd0OU1EZ295MHNNMklwTU1xaHV1RGVRTkVBT2JRRkd6c1ktUlZmenpRMlpaY2EybWpvRFZFYzNydThIdkJ2YnRySVNf": {
     "author": null,
     "category": "US Immigration Changes",
@@ -73904,21 +73996,6 @@
     "category": "National Security",
     "pub_date": "05-15-2025_08-01-26",
     "pull_date": "07-10-2025_11-37-03"
-  },
-  "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.jpn.html": {
-    "author": null,
-    "category": "main_feed",
-    "country": "JA",
-    "creator": null,
-    "description": "Exercise normal precaution<p>in <b>Japan.</b></p>\n<p>U.S. citizens should always exercise caution when traveling abroad. Use these general tips to stay safe.</p>",
-    "identifier": "JA,advisory",
-    "keyword": "advisory",
-    "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.jpn.html",
-    "pub_date": "05-15-2025_00-00-00",
-    "pull_date": "12-30-2025_19-07-37",
-    "source": "https://travel.state.gov",
-    "threat_level": "Level 1: Exercise Normal Precautions",
-    "title": "Japan - Level 1: Exercise Normal Precautions"
   },
   "f2b0f5e5-cd52-458d-a95d-6dae9edc3ba4": {
     "source": "https://www.uscis.gov",
