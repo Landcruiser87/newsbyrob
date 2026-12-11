@@ -1,4 +1,74 @@
 {
+  "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.brb.html": {
+    "author": null,
+    "category": "main_feed",
+    "country": "BB",
+    "creator": null,
+    "description": "Exercise increased caution<p>in <b>Barbados\u00c2\u00a0</b>due to risk of <b>crime</b>.</p>\n<h5>Crime</h5>\n<p>Violent crime can occur in Barbados. U.S. citizens in Barbados have been victims of armed robbery, serious assault, burglary, and rape.</p>\n<ul>\n<li>Petty crime is common, especially in popular tourist locations. Stay aware of your surroundings.</li>\n<li>Most crimes against foreigners are crimes of opportunity, like purse snatching and pickpocketing.</li>\n<li>Police response times are not as fast as in the United States. Police reports may also be delayed or difficult to obtain.</li>\n<li>U.S. tourists should beware of overcharging and scams in tourist areas. You may encounter aggressive vendors. Most sites have tourist police available to help in uncomfortable situations.</li>\n</ul>\n<h5>Hurricanes</h5>\n<p>Barbados regularly experiences hurricanes. </p>\n<ul>\n<li>Review our information on <a href='https://travel.state.gov/en/international-travel/travel-advisories/barbados.html#weather'>Weather and Natural Disasters in Barbados</a>.</li>\n</ul>",
+    "identifier": "BB,advisory",
+    "keyword": "advisory",
+    "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.brb.html",
+    "pub_date": "12-11-2026_00-00-00",
+    "pull_date": "12-11-2026_15-19-01",
+    "source": "https://travel.state.gov",
+    "threat_level": "Level 2: Exercise Increased Caution",
+    "title": "Barbados - Level 2: Exercise Increased Caution"
+  },
+  "CBMiogFBVV95cUxPYktleHkzaDVjZ253NFFFeW5pNDhLczMxMDVUQU00VzJVVUg5SWJjMThNOC0wOEp0dGFQaVd3YnhHWmVkaXFpd3FLSFZTWmJpZW80VGpNeDdva0tFc3ZLR0Ffd1J5ZFBwMkpTd1FwbDRMdEdFdGtNWVhtUFRyN0FwcGViZGZhd3p2WEYtcWZFdWduTWdmWFdTR05xNWFGbTFtMmc": {
+    "author": null,
+    "category": "US Immigration Changes",
+    "creator": null,
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPYktleHkzaDVjZ253NFFFeW5pNDhLczMxMDVUQU00VzJVVUg5SWJjMThNOC0wOEp0dGFQaVd3YnhHWmVkaXFpd3FLSFZTWmJpZW80VGpNeDdva0tFc3ZLR0Ffd1J5ZFBwMkpTd1FwbDRMdEdFdGtNWVhtUFRyN0FwcGViZGZhd3p2WEYtcWZFdWduTWdmWFdTR05xNWFGbTFtMmc?oc=5\" target=\"_blank\">\u2018They moved the goalposts\u2019: how UK plans to change immigration rules are putting lives on hold</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Guardian</font>",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYktleHkzaDVjZ253NFFFeW5pNDhLczMxMDVUQU00VzJVVUg5SWJjMThNOC0wOEp0dGFQaVd3YnhHWmVkaXFpd3FLSFZTWmJpZW80VGpNeDdva0tFc3ZLR0Ffd1J5ZFBwMkpTd1FwbDRMdEdFdGtNWVhtUFRyN0FwcGViZGZhd3p2WEYtcWZFdWduTWdmWFdTR05xNWFGbTFtMmc?oc=5",
+    "pub_date": "12-11-2026_18-35-00",
+    "pull_date": "12-11-2026_15-19-31",
+    "source": "https://www.news.google.com",
+    "title": "\u2018They moved the goalposts\u2019: how UK plans to change immigration rules are putting lives on hold - The Guardian"
+  },
+  "CBMioAFBVV95cUxQOFdWamR3UkxJdmxqcXdmdEZfcWRqX2ZpNUFCZldVdGhtVk04SnBDb18tNmY1ODNxZVlNZUJpZGhXRWNwOGFPLTd1NmhKQjl6WVAtam1Bek0wV2dtWmVUc3RHamxMeVlJbGxQbUxEeE9GbEtESVVFT1lnMGpHaFA4REI3TW00azZLbkNySHgwLXhZYUNraThfblNzeDVyeVpI": {
+    "author": null,
+    "category": "US Immigration Changes",
+    "creator": null,
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQOFdWamR3UkxJdmxqcXdmdEZfcWRqX2ZpNUFCZldVdGhtVk04SnBDb18tNmY1ODNxZVlNZUJpZGhXRWNwOGFPLTd1NmhKQjl6WVAtam1Bek0wV2dtWmVUc3RHamxMeVlJbGxQbUxEeE9GbEtESVVFT1lnMGpHaFA4REI3TW00azZLbkNySHgwLXhZYUNraThfblNzeDVyeVpI?oc=5\" target=\"_blank\">The Immigration Brief Podcast | The Proposed PERM Labor Certification Overhaul</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WR Immigration</font>",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOFdWamR3UkxJdmxqcXdmdEZfcWRqX2ZpNUFCZldVdGhtVk04SnBDb18tNmY1ODNxZVlNZUJpZGhXRWNwOGFPLTd1NmhKQjl6WVAtam1Bek0wV2dtWmVUc3RHamxMeVlJbGxQbUxEeE9GbEtESVVFT1lnMGpHaFA4REI3TW00azZLbkNySHgwLXhZYUNraThfblNzeDVyeVpI?oc=5",
+    "pub_date": "12-11-2026_16-10-28",
+    "pull_date": "12-11-2026_15-19-31",
+    "source": "https://www.news.google.com",
+    "title": "The Immigration Brief Podcast | The Proposed PERM Labor Certification Overhaul - WR Immigration"
+  },
+  "CBMisAFBVV95cUxOOURXbWNpVHZSR25TQS03Nk9UdXd2NVVnNzZVVXhUY2FJa2V4X3hUOEduN0R5dUtySzliR3lKX095el9OeTFQZi1zVExyZkVla1dVS29MSldBUWpnWFNqeGEzaUhoNFBXSDRnRUV1MGhyWlRBVkZjTnQ0QURUVzlNSTdCTFFUWlY0cU1qNkI2QWtLbDBnd05vcHBJVmdCdW9lNUtfY3lvY25aM3hfWkdYVw": {
+    "author": null,
+    "category": "US Immigration Changes",
+    "creator": null,
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOOURXbWNpVHZSR25TQS03Nk9UdXd2NVVnNzZVVXhUY2FJa2V4X3hUOEduN0R5dUtySzliR3lKX095el9OeTFQZi1zVExyZkVla1dVS29MSldBUWpnWFNqeGEzaUhoNFBXSDRnRUV1MGhyWlRBVkZjTnQ0QURUVzlNSTdCTFFUWlY0cU1qNkI2QWtLbDBnd05vcHBJVmdCdW9lNUtfY3lvY25aM3hfWkdYVw?oc=5\" target=\"_blank\">UK immigration rules: key changes for December 2026 and January 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Farrer & Co</font>",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOURXbWNpVHZSR25TQS03Nk9UdXd2NVVnNzZVVXhUY2FJa2V4X3hUOEduN0R5dUtySzliR3lKX095el9OeTFQZi1zVExyZkVla1dVS29MSldBUWpnWFNqeGEzaUhoNFBXSDRnRUV1MGhyWlRBVkZjTnQ0QURUVzlNSTdCTFFUWlY0cU1qNkI2QWtLbDBnd05vcHBJVmdCdW9lNUtfY3lvY25aM3hfWkdYVw?oc=5",
+    "pub_date": "12-11-2026_10-50-16",
+    "pull_date": "12-11-2026_15-19-31",
+    "source": "https://www.news.google.com",
+    "title": "UK immigration rules: key changes for December 2026 and January 2027 - Farrer & Co"
+  },
+  "70764": {
+    "author": null,
+    "category": "Enforcement and Removal",
+    "creator": "ICE Headline News Feed by Category - Enforcement and Removal",
+    "description": "On Nov. 30, HSI Miami reported that Cleon Evereth Murray, a Jamaican national with UK citizenship, signed and entered a change of plea to guilty to the felony of false statement and claim of U.S. citizenship in order to register to vote.",
+    "link": "https://www.ice.gov/news/releases/ballot-bluff-jamaican-national-pleads-guilty-faking-us-citizenship-order-vote",
+    "pub_date": "12-11-2026_13-41-28",
+    "pull_date": "12-11-2026_15-20-08",
+    "source": "https://www.ice.gov",
+    "title": "Ballot bluff: Jamaican national pleads guilty to faking U.S. citizenship in order to vote"
+  },
+  "70763": {
+    "author": null,
+    "category": "Enforcement and Removal",
+    "creator": "ICE Headline News Feed by Category - Enforcement and Removal",
+    "description": "On Dec. 8, ICE Homeland Security Investigations arrested Dalton Leslie, a citizen of Jamica and a U.S. lawful permanent resident, for voting by an alien. Leslie voted in the 2024 general election.",
+    "link": "https://www.ice.gov/news/releases/ice-arrests-alien-new-york-allegedly-illegally-voting-2024-presidential-election",
+    "pub_date": "12-11-2026_12-43-37",
+    "pull_date": "12-11-2026_15-20-08",
+    "source": "https://www.ice.gov",
+    "title": "ICE arrests alien in New York for allegedly illegally voting in 2024 presidential election"
+  },
   "8e401ff5-8c3d-4db7-bacc-4c57a19a618d": {
     "author": null,
     "category": "News Releases",
@@ -64,6 +134,39 @@
     "pull_date": "12-10-2026_15-11-25",
     "source": "https://www.news.google.com",
     "title": "Glenwood Springs changes course in ICE facility lawsuit, shifts focus to fines - Post Independent"
+  },
+  "deba385f-a4a0-4f24-b2bb-703b62380f06": {
+    "author": null,
+    "category": "News Releases",
+    "creator": "USCIS",
+    "description": "Effective Dec. 11, 2026, as directed by President Trump\u2019s January 2025 Executive Order on \u201cSecuring Our Borders,\u201d the Department of Homeland Security (DHS) will terminate the Family Reunification Parole (FRP) loopholes for nationals of Colombia, Cuba, Ecuador, El Salvador, Guatemala, Haiti, and Honduras.",
+    "link": "https://www.uscis.gov/newsroom/news-releases/dhs-terminates-chain-migration-loopholes-prone-to-fraud-and-abuse-threats-to-national-security",
+    "pub_date": "12-10-2026_16-21-19",
+    "pull_date": "12-11-2026_15-18-40",
+    "source": "https://www.uscis.gov",
+    "title": "DHS Terminates Chain Migration Loopholes Prone to Fraud and Abuse, Threats to National Security"
+  },
+  "CBMinwFBVV95cUxNLTcxQ0pWYVJQYW9mLWZOREYtWkl5VEdOaGxYdXNYMXo1LWktQU5ISVFHR29NRDUzaXFwVk9QaDliWHVEcnFtUnVpS0t5MndqRjBWTUg5bjc5OVlLYUd1ZjhwNDNuNkRvSHNpemE1LXp6SlotZ19KOF9UZlV0TUxQUVM1eFZIR1FWRzE1V1kxS2FNS0ZBYWdSbk5QM0ZNNzA": {
+    "author": null,
+    "category": "US Immigration Changes",
+    "creator": null,
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNLTcxQ0pWYVJQYW9mLWZOREYtWkl5VEdOaGxYdXNYMXo1LWktQU5ISVFHR29NRDUzaXFwVk9QaDliWHVEcnFtUnVpS0t5MndqRjBWTUg5bjc5OVlLYUd1ZjhwNDNuNkRvSHNpemE1LXp6SlotZ19KOF9UZlV0TUxQUVM1eFZIR1FWRzE1V1kxS2FNS0ZBYWdSbk5QM0ZNNzA?oc=5\" target=\"_blank\">Many immigrants have 10 days to report a move. Who\u2019s exempt?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">San Antonio Express-News</font>",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLTcxQ0pWYVJQYW9mLWZOREYtWkl5VEdOaGxYdXNYMXo1LWktQU5ISVFHR29NRDUzaXFwVk9QaDliWHVEcnFtUnVpS0t5MndqRjBWTUg5bjc5OVlLYUd1ZjhwNDNuNkRvSHNpemE1LXp6SlotZ19KOF9UZlV0TUxQUVM1eFZIR1FWRzE1V1kxS2FNS0ZBYWdSbk5QM0ZNNzA?oc=5",
+    "pub_date": "12-10-2026_22-39-42",
+    "pull_date": "12-11-2026_15-19-31",
+    "source": "https://www.news.google.com",
+    "title": "Many immigrants have 10 days to report a move. Who\u2019s exempt? - San Antonio Express-News"
+  },
+  "CBMiygFBVV95cUxNcGcwVnFoaDFuR1Q3d0EyTEdjNW1LcGRab3pXY2xiMlNGd1pabDhWN29PQXBzd3A1dU5zVkZ5RUJDU0VjT3ZEVHJoUm04UHhqZHEyaE5iYlNSN0VRX2lSMXhJMWdia1pNdGJoNVA2UE1EZkdRNFBMSTNtcTRWWHZ6RnBaLWhiWmI2NFYwQ2pUV0FXVTY1VVgtaDJUWF9XaU5CZGd6NEE0MFhzV3VOYjBhSmo4eUdMN0tzaGhlQlk4dU1vblhTck14YTJR": {
+    "author": null,
+    "category": "US Immigration Changes",
+    "creator": null,
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNcGcwVnFoaDFuR1Q3d0EyTEdjNW1LcGRab3pXY2xiMlNGd1pabDhWN29PQXBzd3A1dU5zVkZ5RUJDU0VjT3ZEVHJoUm04UHhqZHEyaE5iYlNSN0VRX2lSMXhJMWdia1pNdGJoNVA2UE1EZkdRNFBMSTNtcTRWWHZ6RnBaLWhiWmI2NFYwQ2pUV0FXVTY1VVgtaDJUWF9XaU5CZGd6NEE0MFhzV3VOYjBhSmo4eUdMN0tzaGhlQlk4dU1vblhTck14YTJR?oc=5\" target=\"_blank\">New Bedford mayor calls for immigration reform following ICE raids</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SouthCoastToday.com</font>",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcGcwVnFoaDFuR1Q3d0EyTEdjNW1LcGRab3pXY2xiMlNGd1pabDhWN29PQXBzd3A1dU5zVkZ5RUJDU0VjT3ZEVHJoUm04UHhqZHEyaE5iYlNSN0VRX2lSMXhJMWdia1pNdGJoNVA2UE1EZkdRNFBMSTNtcTRWWHZ6RnBaLWhiWmI2NFYwQ2pUV0FXVTY1VVgtaDJUWF9XaU5CZGd6NEE0MFhzV3VOYjBhSmo4eUdMN0tzaGhlQlk4dU1vblhTck14YTJR?oc=5",
+    "pub_date": "12-10-2026_21-07-00",
+    "pull_date": "12-11-2026_15-19-31",
+    "source": "https://www.news.google.com",
+    "title": "New Bedford mayor calls for immigration reform following ICE raids - SouthCoastToday.com"
   },
   "7e113165-6aeb-44eb-b509-5c47229c48de": {
     "author": null,
@@ -26748,21 +26851,6 @@
     "pull_date": "04-12-2026_13-11-39",
     "source": "https://www.news.google.com",
     "title": "ICE Quietly Changes I-9 Offenses, Raising Employer Fine Risk - Law360"
-  },
-  "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.brb.html": {
-    "author": null,
-    "category": "main_feed",
-    "country": "BB",
-    "creator": null,
-    "description": "Exercise normal precaution<p>in <b>Barbados</b>.</p>\n<p>Barbados is generally a safe destination for travelers.</p>\n<ul>\n<li>Petty crime is common, especially in popular tourist locations. Stay aware of your surroundings.</li>\n<li>Most crimes against foreigners are crimes of opportunity, like purse snatching and pickpocketing.</li>\n</ul>\n<p>Review our <a href='/en/international-travel/travel-advisories/barbados.html#requirements'>travel guidance</a> for Barbados to learn how to prepare for a safe trip.</p>",
-    "identifier": "BB,advisory",
-    "keyword": "advisory",
-    "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.brb.html",
-    "pub_date": "04-10-2026_00-00-00",
-    "pull_date": "09-23-2026_15-23-51",
-    "source": "https://travel.state.gov",
-    "threat_level": "Level 1: Exercise Normal Precautions",
-    "title": "Barbados - Level 1: Exercise Normal Precautions"
   },
   "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/bermuda-travel-advisory.html": {
     "author": null,
